@@ -457,22 +457,43 @@ export const data: Array<Demo> = [
       apiDocURL: '',
       canIUseURL: 'https://caniuse.com/rtcpeerconnection',
     },
-  }, {
-  id: 'beacon-api', 
-  emoji: '📡',
-  title: 'Beacon API', 
-  description: 'The Beacon API is used to send an asynchronous and non-blocking request to a web server. The request does not expect a response. This demo shows how it works using an example.', 
-  meta: {
-    author: { 
-      name: 'Raúl',
-      social: {
-        email: 'raulfrancobouso@gmail.com', 
-        github: 'raulfb',
-        twitter: 'raulfb28',
-      },
-    },
-    apiDocURL: '',
-    canIUseURL: 'https://caniuse.com/?search&#x3D;beacon%20api', 
   },
-}, //replace item here
+  {
+    id: 'beacon-api',
+    emoji: '📡',
+    title: 'Beacon API',
+    description:
+      'The Beacon API is used to send an asynchronous and non-blocking request to a web server. The request does not expect a response. This demo shows how it works using an example.',
+    meta: {
+      author: {
+        name: 'Raúl',
+        social: {
+          email: 'raulfrancobouso@gmail.com',
+          github: 'raulfb',
+          twitter: 'raulfb28',
+        },
+      },
+      apiDocURL: '',
+      canIUseURL: 'https://caniuse.com/?search&#x3D;beacon%20api',
+    },
+  },
+  {
+    id: 'web-animation',
+    emoji: '🟦🔄',
+    title: 'Web Animation API Demo',
+    description:
+      'This demo shows how to animate a colored box using the Web Animation API.',
+    meta: {
+      author: {
+        name: 'Misganaw Habtamu',
+        social: {
+          email: 'misganawa956@gmial.com',
+          github: 'Harlov19',
+          twitter: 'Misganaw529602',
+        },
+      },
+      apiDocURL: '',
+      canIUseURL: 'https://caniuse.com/web-animation',
+    },
+  }, //replace item here
 ];

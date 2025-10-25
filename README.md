@@ -93,6 +93,7 @@ So far, it includes the following examples:
 1. 📃 Page Visibility API
 1. 💬 WebRTC
 1. 📡 Beacon API
+1. 🟦🔄 Web Animation API Demo
 
 # 🤝 Open Source
 
