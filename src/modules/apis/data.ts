@@ -457,22 +457,44 @@ export const data: Array<Demo> = [
       apiDocURL: '',
       canIUseURL: 'https://caniuse.com/rtcpeerconnection',
     },
-  }, {
-  id: 'beacon-api', 
-  emoji: '📡',
-  title: 'Beacon API', 
-  description: 'The Beacon API is used to send an asynchronous and non-blocking request to a web server. The request does not expect a response. This demo shows how it works using an example.', 
-  meta: {
-    author: { 
-      name: 'Raúl',
-      social: {
-        email: 'raulfrancobouso@gmail.com', 
-        github: 'raulfb',
-        twitter: 'raulfb28',
-      },
-    },
-    apiDocURL: '',
-    canIUseURL: 'https://caniuse.com/?search&#x3D;beacon%20api', 
   },
-}, //replace item here
+  {
+    id: 'beacon-api',
+    emoji: '📡',
+    title: 'Beacon API',
+    description:
+      'The Beacon API is used to send an asynchronous and non-blocking request to a web server. The request does not expect a response. This demo shows how it works using an example.',
+    meta: {
+      author: {
+        name: 'Raúl',
+        social: {
+          email: 'raulfrancobouso@gmail.com',
+          github: 'raulfb',
+          twitter: 'raulfb28',
+        },
+      },
+      apiDocURL: '',
+      canIUseURL: 'https://caniuse.com/?search&#x3D;beacon%20api',
+    },
+  },
+  {
+    id: 'permissions-api',
+    emoji: '🚦',
+    title: 'Permissions API',
+    description:
+      'The Permissions API provides a consistent programmatic way to query the status of API permissions attributed to the current context, such as a web page or worker. For example, it can be used to determine if permission to access a particular feature or API has been granted, denied, or requires specific user permission.',
+    meta: {
+      author: {
+        name: 'Odunayo Mohammed',
+        social: {
+          email: 'factman60@gmail.com',
+          github: 'factman',
+          twitter: 'MohammedFactman',
+        },
+      },
+      apiDocURL:
+        'https://developer.mozilla.org/en-US/docs/Web/API/Permissions_API',
+      canIUseURL: 'https://caniuse.com/permissions-api',
+    },
+  }, //replace item here
 ];
