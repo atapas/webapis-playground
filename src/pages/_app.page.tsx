@@ -50,6 +50,10 @@ function MyApp({ Component, pageProps, router }: AppProps) {
 
         <link rel="manifest" href="/manifest.json" />
         <link rel="apple-touch-icon" href="/apple-icon.png"></link>
+        <meta
+          property="og:image"
+          content="https://webapis-playground.vercel.app/readme/og.png"
+        />
       </Head>
 
       <SEO
