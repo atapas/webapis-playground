@@ -64,6 +64,11 @@ function MyApp({ Component, pageProps, router }: AppProps) {
           'full screen',
           'next.js',
         ]}
+        facebook={{
+          image: 'https://webapis-playground.vercel.app/readme/og.png',
+          url: 'https://webapis-playground.vercel.app/',
+          type: 'website',
+        }}
         twitter={{
           site: '@tapasadhikary',
           image: 'https://webapis-playground.vercel.app/readme/og.png',
